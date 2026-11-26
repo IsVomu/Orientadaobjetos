@@ -1,0 +1,2 @@
+2026-11-26 09:56:10,991 ERROR repositorio: Error de base de datos al leer: ORA-00942: la tabla o vista no existe
+Help: https://docs.oracle.com/error-help/db/ora-00942/
