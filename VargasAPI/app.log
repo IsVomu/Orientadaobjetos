@@ -1,0 +1,19 @@
+2026-11-26 09:56:10,991 ERROR repositorio: Error de base de datos al leer: ORA-00942: la tabla o vista no existe
+Help: https://docs.oracle.com/error-help/db/ora-00942/
+2026-11-26 10:57:56,401 WARNING autenticacion: Contraseña incorrecta para el usuario 'Esteban.123'.
+2026-11-26 10:58:12,102 INFO autenticacion: Inicio de sesión correcto: 'Esteban.123'.
+2026-11-26 10:58:21,843 WARNING servicio_api: Error de conexión consultando 'euro': ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-11-26 10:58:21,843 INFO servicio_api: Consulta a la API finalizada para el indicador 'euro'.
+2026-11-26 11:24:14,331 INFO autenticacion: Inicio de sesión correcto: 'Esteban.123'.
+2026-11-26 11:24:20,266 INFO servicio_api: Consulta a findic.cl finalizada para el indicador 'dolar'.
+2026-11-26 11:24:20,268 INFO servicio_api: Indicador 'dolar' obtenido desde findic.cl.
+2026-11-26 11:24:27,824 INFO servicio_api: Consulta a findic.cl finalizada para el indicador 'euro'.
+2026-11-26 11:24:27,826 INFO servicio_api: Indicador 'euro' obtenido desde findic.cl.
+2026-11-26 11:24:32,942 INFO servicio_api: Consulta a findic.cl finalizada para el indicador 'uf'.
+2026-11-26 11:24:32,944 INFO servicio_api: Indicador 'uf' obtenido desde findic.cl.
+2026-11-26 11:24:37,830 INFO servicio_api: Consulta a findic.cl finalizada para el indicador 'utm'.
+2026-11-26 11:24:37,832 INFO servicio_api: Indicador 'utm' obtenido desde findic.cl.
+2026-11-26 11:24:45,948 INFO servicio_api: Consulta a findic.cl finalizada para el indicador 'ipc'.
+2026-11-26 11:24:45,950 INFO servicio_api: Indicador 'ipc' obtenido desde findic.cl.
+2026-11-26 11:25:10,061 INFO servicio_api: Consulta a findic.cl finalizada para el indicador 'dolar'.
+2026-11-26 11:25:10,063 INFO servicio_api: Indicador 'dolar' obtenido desde findic.cl.
